@@ -1,0 +1,40 @@
+body{
+    background-color: #fff;
+}
+
+
+
+button {
+  border-radius: 50px 50px 50px 50px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 35px;
+  padding-right: 35px;
+  background-color: inherit;
+}
+
+.btn {
+  border: 1px soloid black;
+  border-radius: 50px 50px 50px 50px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 30px;
+  padding-right: 30px;
+  color: white;
+  background-color: black;
+}
+
+.nav-item {
+  display: flex;
+  margin: 30px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+section + img{
+    overflow: hidden;
+    object-fit: cover;
+    
+}
+
+
